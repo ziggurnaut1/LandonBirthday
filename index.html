@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 10th Birthday Landon</title>
+
+  <!-- Google Font for a clean scary look -->
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #000000;
+      --red-main: #d10000;
+      --red-glow: #ff2a2a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      font-family: 'Creepster', cursive;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wrap {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    h1 {
+      color: var(--red-main);
+      font-size: clamp(3rem, 10vw, 8rem);
+      line-height: 1.2;
+      letter-spacing: 0.05em;
+      text-align: center;
+
+      /* Much cleaner glow for readability */
+      text-shadow:
+        0 0 5px var(--red-glow),
+        0 0 15px rgba(255, 0, 0, 0.6),
+        0 0 25px rgba(255, 0, 0, 0.4);
+
+      animation: pulse 2.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        text-shadow:
+          0 0 5px var(--red-glow),
+          0 0 15px rgba(255, 0, 0, 0.6),
+          0 0 25px rgba(255, 0, 0, 0.4);
+      }
+      50% {
+        transform: scale(1.05);
+        text-shadow:
+          0 0 10px var(--red-glow),
+          0 0 25px rgba(255, 0, 0, 0.8),
+          0 0 40px rgba(255, 0, 0, 0.6);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Happy 10th Birthday Landon</h1>
+  </div>
+</body>
+</html>
